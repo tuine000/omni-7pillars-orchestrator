@@ -1,15 +1,15 @@
 ---
 name: omni-7pillars-orchestrator
-description: Universal 7-Pillar AI Orchestration Framework for Claude, Gemini, Cursor, Codex, and Antigravity. Automatically activates for complex requests, multi-file coding, prompt optimization, codebase refactoring, market research, security audits, and parallel agent execution. Synthesizes Knowledge Graphs, Persistent Memory, Prompt Optimization (prompt-master, EARS), Token Economy, Fact Verification, Guardrails, and Subagent Orchestration.
+description: Enterprise-grade multi-pillar orchestration framework for AI agents (Claude Code, Gemini CLI, Cursor IDE, Codex, Antigravity). Automatically activates for complex software engineering, prompt optimization, codebase refactoring, research, security audits, and parallel agent execution. Standardizes Knowledge Graph AST retrieval, persistent session memory, tool-specific prompt engineering (prompt-master, EARS), token budgeting, logic verification, safety guardrails, and parallel subagent orchestration.
 ---
 
 # Omni 7-Pillar AI Orchestration Framework (`omni-7pillars-orchestrator`)
 
-The **Omni 7-Pillar AI Orchestration Framework** provides an autonomous, multi-pillar operational standard for AI coding assistants and autonomous agents.
+An enterprise-grade, multi-domain cognitive orchestration framework engineered for modern AI Coding Assistants and Autonomous Agent ecosystems.
 
-## 🏛️ Framework Pillar Summary
+## 🏛️ Architecture & Core Pillars
 
-Before executing complex user requests, the agent implicitly synthesizes and applies the following 7 pillars:
+Before executing complex software engineering or multi-file operations, the engine implicitly synthesizes 7 architectural pillars:
 
 ```
                   ┌─────────────────────────────────────────┐
@@ -30,20 +30,20 @@ Before executing complex user requests, the agent implicitly synthesizes and app
                          7. Subagent Orchestrator
 ```
 
-1. **Knowledge Graph Retrieval**: AST & entity mapping (`graphify`, `understand-chat`, `llm-wiki`, `notion`).
-2. **Persistent Memory & Learning**: Long-term state retention (`claude-mem`, `agent-memory-systems`, `learn`).
-3. **Prompt Optimization & Humanizing**: Dynamic prompt enhancement, tool routing & AI cliché removal (`enhance-prompt`, `prompt-optimizer`, `prompt-master`, `humanizer`, `unslop`, `i-have-adhd`).
-4. **Context Pruning & Token Savings**: Token budgeting & state compression (`recursive-context-pruning-token-budgeting`, `context-save`, `context-restore`).
-5. **Fact Verification & Logic Audit**: Logic consistency check & vulnerability audit (`fact-checker`, `logical-lens`, `vibe-code-auditor`).
-6. **Safety & Privacy Guardrails**: Destruction prevention & secret protection (`careful`, `guard`, `varlock`).
-7. **Parallel Subagent Orchestration**: Multi-worker dispatch & quota management (`subagent-orchestrator`, `hermes-subagent-driven-development`).
+1. **Knowledge Graph Retrieval**: AST & symbol dependency mapping (`graphify`, `understand-chat`, `llm-wiki`, `notion`).
+2. **Persistent Memory & Learning**: Long-term state retention & cross-session entity tracking (`claude-mem`, `agent-memory-systems`, `learn`).
+3. **Prompt Optimization & Humanizing**: Tool-specific prompt engineering & cliché-free formatting (`enhance-prompt`, `prompt-optimizer`, `prompt-master`, `humanizer`, `unslop`, `i-have-adhd`).
+4. **Context Economy & Token Savings**: Working state stashing & KV cache optimization (`recursive-context-pruning-token-budgeting`, `context-save`, `context-restore`).
+5. **Fact Verification & Logic Audit**: Premise verification & static code vulnerability audits (`fact-checker`, `logical-lens`, `vibe-code-auditor`).
+6. **Safety & Privacy Guardrails**: Non-destructive command interception & credential protection (`careful`, `guard`, `varlock`).
+7. **Parallel Subagent Orchestration**: Quota-aware multi-worker dispatch (`subagent-orchestrator`, `hermes-subagent-driven-development`).
 
 ---
 
-## ⚡ Operational Protocol
+## ⚡ Operational Execution Pipeline
 
-1. **Phase 1: Deep Inspection**: Query Knowledge Graph & Persistent Memory before executing file edits.
-2. **Phase 2: Prompt & Context Optimization**: Clarify objectives via `prompt-master` & `prompt-optimizer`, compress active context history.
-3. **Phase 3: Guardrail Check**: Intercept destructive actions (`careful`, `guard`) and verify secrets (`varlock`).
-4. **Phase 4: Parallel Subagent Execution**: Dispatch subagents for multi-file operations.
-5. **Phase 5: Verification & Delivery**: Perform logic audit, strip AI-isms (`humanizer`), and deliver results.
+- **Phase 1: AST & Memory Inspection**: Retrieve code dependency graphs and prior session learnings.
+- **Phase 2: Intent & Prompt Refinement**: Apply tool-specific prompt routing (`prompt-master`) and EARS requirement syntax.
+- **Phase 3: Security & Secret Verification**: Audit shell commands (`guard`) and `.env` credentials (`varlock`).
+- **Phase 4: Multi-Worker Parallel Dispatch**: Distribute file refactoring tasks across isolated subagents.
+- **Phase 5: Automated Verification & Delivery**: Perform logic audit, strip AI clichés, and deliver production-ready code.
