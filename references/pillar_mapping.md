@@ -25,9 +25,11 @@ Comprehensive technical breakdown of all 7 pillars and their corresponding tools
 ---
 
 ## ✏️ Pillar 3: Prompt Optimization & Humanizing
-- **Objective**: Intent refinement, cliché stripping, and ADHD-optimized formatting.
+- **Objective**: Intent refinement, tool-specific prompt routing, cliché stripping, and ADHD-optimized formatting.
 - **Key Tools**:
   - `enhance-prompt`: Objective refinement.
+  - `prompt-optimizer`: EARS requirement syntax specification generator.
+  - `prompt-master`: Tool-specific prompt engineering (Claude Opus XML tags, GPT compact prompts, Cursor coding agent specs, Midjourney AI art prompts).
   - `humanizer` / `unslop`: Stripping artificial AI buzzwords ("delve", "testament", "tapestry").
   - `i-have-adhd`: Output formatting for fast scanning (direct answers, numbered steps, <= 5 item lists).
 
